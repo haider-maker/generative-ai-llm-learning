@@ -78,3 +78,9 @@ results/
 # Local folder inventory
 # ==========================================
 folder_structure.txt
+
+# ==========================================
+# Course 6 - AI Agents Lab
+# ==========================================
+!building_ai_agents_from_scratch_lab/data/
+!building_ai_agents_from_scratch_lab/data/The-Daily-Dish-FAQ.pdf
