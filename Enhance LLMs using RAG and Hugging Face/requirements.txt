@@ -1,0 +1,7 @@
+
+wget
+torch
+numpy
+faiss-cpu
+transformers
+tokenizers
