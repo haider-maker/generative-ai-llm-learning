@@ -84,3 +84,19 @@ folder_structure.txt
 # ==========================================
 !building_ai_agents_from_scratch_lab/data/
 !building_ai_agents_from_scratch_lab/data/The-Daily-Dish-FAQ.pdf
+
+# ==========================================
+# LangChain RAG Application
+# ==========================================
+!LangChain RAG Application/data/
+!LangChain RAG Application/data/companyPolicies.txt
+
+# ==========================================
+# Local vector databases
+# ==========================================
+chroma_db/
+
+# ==========================================
+# Local environment backups
+# ==========================================
+environment_backup.yml
